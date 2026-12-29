@@ -1,4 +1,4 @@
-# 🎬 Anime & TV Series Tracker# 🎬 Anime & TV Series Tracker# 🎬 Anime & TV Series Tracker - Complete Guide
+# 🎬 Anime & TV Series Tracker Complete Guide
 
 
 
